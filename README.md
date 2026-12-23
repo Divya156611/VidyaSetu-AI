@@ -81,29 +81,6 @@ Instead of letting an LLM guess eligibility or invent scheme deadlines, VidyaSet
 | **5. AI Eligibility Assistant** | `screenshots/ai-assistant.png` | LangGraph agent trace strip, tool calls, ChromaDB evidence, and official sources | Pending capture |
 | **6. Application Tracker** | `screenshots/application-tracker.png` | Application status workflow, deadline overview, and document readiness progress | Pending capture |
 
-<details>
-<summary>📋 Ready-to-enable GitHub Gallery Snippet (uncomment in README.md after adding PNGs to screenshots/)</summary>
-
-```markdown
-<table>
-  <tr>
-    <td align="center"><strong>Home Dashboard</strong><br><img src="screenshots/home-dashboard.png" alt="Home Dashboard" width="420"/></td>
-    <td align="center"><strong>Scholarship Discovery</strong><br><img src="screenshots/scholarship-discovery.png" alt="Scholarship Discovery" width="420"/></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Student Profile</strong><br><img src="screenshots/student-profile.png" alt="Student Profile" width="420"/></td>
-    <td align="center"><strong>Scholarship Details</strong><br><img src="screenshots/scholarship-details.png" alt="Scholarship Details" width="420"/></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>AI Eligibility Assistant</strong><br><img src="screenshots/ai-assistant.png" alt="AI Eligibility Assistant" width="420"/></td>
-    <td align="center"><strong>Application Tracker</strong><br><img src="screenshots/application-tracker.png" alt="Application Tracker" width="420"/></td>
-  </tr>
-</table>
-```
-
-</details>
-
----
 
 <a id="project-highlights"></a>
 ## ✨ Project Highlights

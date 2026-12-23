@@ -71,18 +71,6 @@ Instead of letting an LLM guess eligibility or invent scheme deadlines, VidyaSet
 ### 6. Application Tracker
 ![Application Tracker](screenshots/application-tracker.png)
 
-
-| Screen | Expected File | What It Demonstrates | Status |
-| :--- | :--- | :--- | :--- |
-| **1. Home Dashboard** | `screenshots/home-dashboard.png` | Hero CTA, live KPI strip, capability cards, recent schemes, portal announcements | Pending capture |
-| **2. Scholarship Discovery** | `screenshots/scholarship-discovery.png` | Multi-filter Pandas search with 3-tier deterministic eligibility badges | Pending capture |
-| **3. Student Profile** | `screenshots/student-profile.png` | 3-step consent-first profile wizard, completeness meter, Edit/Clear controls | Pending capture |
-| **4. Scholarship Details** | `screenshots/scholarship-details.png` | Scheme requirements strip, citations, and `"Check My Eligibility"` breakdown | Pending capture |
-| **5. AI Eligibility Assistant** | `screenshots/ai-assistant.png` | LangGraph agent trace strip, tool calls, ChromaDB evidence, and official sources | Pending capture |
-| **6. Application Tracker** | `screenshots/application-tracker.png` | Application status workflow, deadline overview, and document readiness progress | Pending capture |
-
-
-<a id="project-highlights"></a>
 ## ✨ Project Highlights
 
 - **Multi-Agent Orchestration with LangGraph:** Stateful `StateGraph` (`AgentState`) coordinating a Supervisor and three specialized agents (`Search`, `Eligibility`, `Document Assistant`) plus a `RAG Knowledge Assistant` node.

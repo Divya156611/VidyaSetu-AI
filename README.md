@@ -63,7 +63,7 @@ Instead of letting an LLM guess eligibility or invent scheme deadlines, VidyaSet
 ![Student Profile](screenshots/student-profile.png)
 
 ### 4. Scholarship Details
-![Scholarship Details](screenshots/scholarship-details.png)
+![Scholarship Details](screenshots/scholarship-detail.png)
 
 ### 5. AI Eligibility Assistant
 ![AI Eligibility Assistant](screenshots/ai-assistant.png)

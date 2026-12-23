@@ -1,5 +1,5 @@
 # 🎓 VidyaSetu AI
-## https://vidyasetu-ai-yowklgvu8vmeprhbwxz2zg.streamlit.app/
+### https://vidyasetu-ai-yowklgvu8vmeprhbwxz2zg.streamlit.app/
 **AI-Powered Scholarship Discovery & Eligibility Assistant for Indian Students**
 
 > *"Your Education Deserves Every Opportunity."*

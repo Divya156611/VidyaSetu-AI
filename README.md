@@ -50,19 +50,27 @@ Instead of letting an LLM guess eligibility or invent scheme deadlines, VidyaSet
 <a id="application-preview"></a>
 ## 🖼️ Application Preview
 
-> **Status Note:** The `screenshots/` directory has been initialized in the repository, and the 6 UI screenshots have not been captured yet. Add the PNG files below after launching the app locally so GitHub can render the visual gallery.
 
-Expected screenshot layout:
+## Application Screenshots
 
-```text
-screenshots/
-├── home-dashboard.png
-├── scholarship-discovery.png
-├── student-profile.png
-├── scholarship-details.png
-├── ai-assistant.png
-└── application-tracker.png
-```
+### 1. Home Dashboard
+![Home Dashboard](screenshots/home-dashboard.png)
+
+### 2. Scholarship Discovery
+![Scholarship Discovery](screenshots/scholarship-discovery.png)
+
+### 3. Student Profile
+![Student Profile](screenshots/student-profile.png)
+
+### 4. Scholarship Details
+![Scholarship Details](screenshots/scholarship-details.png)
+
+### 5. AI Eligibility Assistant
+![AI Eligibility Assistant](screenshots/ai-assistant.png)
+
+### 6. Application Tracker
+![Application Tracker](screenshots/application-tracker.png)
+
 
 | Screen | Expected File | What It Demonstrates | Status |
 | :--- | :--- | :--- | :--- |

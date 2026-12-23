@@ -50,9 +50,6 @@ Instead of letting an LLM guess eligibility or invent scheme deadlines, VidyaSet
 <a id="application-preview"></a>
 ## 🖼️ Application Preview
 
-
-## Application Screenshots
-
 ### 1. Home Dashboard
 ![Home Dashboard](screenshots/home-dashboard.png)
 
